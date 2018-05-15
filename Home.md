@@ -1,4 +1,30 @@
-# Prequisites
+# About
+
+This is my personal repository to manage and distribute my dotfiles with just git. Feel free to fork it and adjust it to your needs.
+
+## Packages
+The listed packages below are used. Please install them with the package manager of your choice beforehand.
+
+* git
+* vim
+* zsh
+* colordiff
+* pygmentize
+* [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh) 
+* rxvt-unicode
+* urxvt-perls
+* i3-gaps
+* i3lock
+* xrandr
+* feh
+* polybar
+* compton
+* rofi
+* hack
+* noto sans
+* font awesome
+* powerline fonts
+* Optional: login manager {sddm,gdm,lightdm} (or setup a xinitrc)
 
 ## Setup 
 Fork this repository to customize it to your needs. Then setup the dotfile management like described in [this guide](https://developer.atlassian.com/blog/2016/02/best-way-to-store-dotfiles-git-bare-repo/). Here is a short version of it:
