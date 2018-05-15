@@ -11,5 +11,7 @@ alias config='/usr/bin/git --git-dir=$HOME/.cfg/ --work-tree=$HOME'
 ```bash 
 $ echo ".cfg" >> .gitignore
 ```
-3. Clone the dotfile repository
-TODO
+3. Clone your dotfiles repository
+```bash
+git clone --bare <git-repo-url> $HOME/.cfg
+```
