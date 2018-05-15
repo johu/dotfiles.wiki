@@ -3,7 +3,7 @@
 ## Dotfile mangement
 Short version of this [Guide for dotfile management](https://developer.atlassian.com/blog/2016/02/best-way-to-store-dotfiles-git-bare-repo/).
 
-1. Alias in .bashrc or .zshrc:
+1. Alias in .bashrc or .zshrc (you will need to set the alias for current session or restart your terminal):
 ```bash
 alias config='/usr/bin/git --git-dir=$HOME/.cfg/ --work-tree=$HOME'
 ```
@@ -11,7 +11,12 @@ alias config='/usr/bin/git --git-dir=$HOME/.cfg/ --work-tree=$HOME'
 ```bash 
 $ echo ".cfg" >> .gitignore
 ```
-3. Clone your dotfiles repository
+3. Clone your dotfiles repository. If you have conflicting files while `config checkout`, then backup/move them away.
 ```bash
-git clone --bare <git-repo-url> $HOME/.cfg
+$ git clone --bare <git-repo-url> $HOME/.cfg
+$ config checkout
+```
+4. Don't show untracked files
+```bash
+$ config config --local status.showUntrackedFiles no
 ```
