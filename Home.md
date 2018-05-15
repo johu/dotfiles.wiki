@@ -1,6 +1,5 @@
 # About
-
-This is my personal repository to manage and distribute my dotfiles with just git. Feel free to fork it and adjust it to your needs.
+This is my personal repository to manage and distribute my dotfiles with just git. Feel free to fork and adjust it to your needs.
 
 ## Packages
 The listed packages below are used. Please install them with the package manager of your choice beforehand.
