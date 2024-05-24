@@ -6,10 +6,20 @@ The listed packages below are used. Please install them with the package manager
 
 * git
 * vim
+* neovim
 * zsh
+* zsh-autosuggestions
+* zsh-syntax-highlighting
+* tmux
 * colordiff
 * pygmentize
-* [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh) 
+* bat
+* eza
+* thefuck
+* zoxide
+* [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
+* alacritty
+* fd
 * rxvt-unicode
 * urxvt-perls
 * i3-gaps
@@ -23,6 +33,7 @@ The listed packages below are used. Please install them with the package manager
 * noto sans
 * font awesome
 * powerline fonts
+* nerd fonts
 * Optional: login manager {sddm,gdm,lightdm} (or setup a xinitrc)
 
 ## Setup 
