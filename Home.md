@@ -43,7 +43,8 @@ alias config='/usr/bin/git --git-dir=$HOME/.cfg/ --work-tree=$HOME'
 ```
 2. Prevent recursion problems
 ```bash 
-$ echo ".cfg" >> .gitignore
+$ mkdir -p ~/.config/git
+$ echo ".cfg" >> .config/git/ignore
 ```
 3. Clone your dotfiles repository. If you have conflicting files while `config checkout`, then backup/move them away.
 ```bash
