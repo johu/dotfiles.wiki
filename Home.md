@@ -20,8 +20,6 @@ The listed packages below are used. Please install them with the package manager
 * alacritty
 * fd
 * ripgrep
-* rxvt-unicode
-* urxvt-perls
 * i3-gaps
 * i3lock
 * xrandr
