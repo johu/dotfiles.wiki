@@ -5,19 +5,18 @@ This is my personal repository to manage and distribute my dotfiles with just gi
 The listed packages below are used. Please install them with the package manager of your choice beforehand.
 
 * git
-* vim
 * neovim
 * zsh
 * zsh-autosuggestions
 * zsh-syntax-highlighting
 * tmux
 * colordiff
-* pygmentize
 * bat
 * eza
 * thefuck
 * zoxide
 * [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
+* [pure prompt](https://github.com/sindresorhus/pure)
 * alacritty
 * fd
 * ripgrep
