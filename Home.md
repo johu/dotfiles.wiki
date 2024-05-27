@@ -16,7 +16,7 @@ The listed packages below are used. Please install them with the package manager
 * thefuck
 * zoxide
 * [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
-* [pure prompt](https://github.com/sindresorhus/pure)
+* [powerlevel10k prompt](https://github.com/romkatv/powerlevel10k)
 * alacritty
 * fd
 * ripgrep
