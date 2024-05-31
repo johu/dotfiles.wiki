@@ -9,13 +9,13 @@ The listed packages below are used. Please install them with the package manager
 * zsh
 * zsh-autosuggestions
 * zsh-syntax-highlighting
+* zsh-completions
 * tmux
 * colordiff
 * bat
 * eza
 * thefuck
 * zoxide
-* [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
 * [powerlevel10k prompt](https://github.com/romkatv/powerlevel10k)
 * alacritty
 * fd
