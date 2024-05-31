@@ -5,20 +5,16 @@ This is my personal repository to manage and distribute my dotfiles with just gi
 The listed packages below are used. Please install them with the package manager of your choice beforehand.
 
 * git
+* alacritty
 * neovim
 * zsh
-* zsh-autosuggestions
-* zsh-syntax-highlighting
-* zsh-completions
 * tmux
 * colordiff
 * bat
+* fd
 * eza
 * thefuck
 * zoxide
-* [powerlevel10k prompt](https://github.com/romkatv/powerlevel10k)
-* alacritty
-* fd
 * ripgrep
 * i3-gaps
 * i3lock
