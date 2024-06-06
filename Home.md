@@ -16,8 +16,6 @@ The listed packages below are used. Please install them with the package manager
 * thefuck
 * zoxide
 * ripgrep
-* i3-gaps
-* i3lock
 * xrandr
 * feh
 * polybar
