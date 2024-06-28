@@ -4,6 +4,7 @@ This is my personal repository to manage and distribute my dotfiles with just gi
 ## Packages
 The listed packages below are used. Please install them with the package manager of your choice beforehand.
 
+### Terminal
 * git
 * alacritty
 * neovim
@@ -16,16 +17,19 @@ The listed packages below are used. Please install them with the package manager
 * thefuck
 * zoxide
 * ripgrep
-* xrandr
-* feh
-* polybar
-* compton
-* rofi
 * hack
 * noto sans
 * font awesome
 * powerline fonts
 * nerd fonts
+
+### Desktop
+* bspwm
+* xrandr
+* feh
+* polybar
+* compton
+* rofi
 * Optional: login manager {sddm,gdm,lightdm} (or setup a xinitrc)
 
 ## Setup 
