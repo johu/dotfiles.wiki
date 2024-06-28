@@ -29,11 +29,11 @@ The listed packages below are used. Please install them with the package manager
 * Optional: login manager {sddm,gdm,lightdm} (or setup a xinitrc)
 
 ## Setup 
-Fork this repository to customize it to your needs. Then setup the dotfile management like described in [this guide](https://developer.atlassian.com/blog/2016/02/best-way-to-store-dotfiles-git-bare-repo/). Here is a short version of it:
+Fork this repository to customize it to your needs. The setup dotfile management is set up like described in [this guide](https://developer.atlassian.com/blog/2016/02/best-way-to-store-dotfiles-git-bare-repo/). Additionally to the the article the [dotbare](https://github.com/kazhala/dotbare) zsh plugin is installed to enhance the management of the bare repository. Here is a condensed version for you:
 
-1. Alias in .bashrc or .zshrc (you will need to set the alias for current session or restart your terminal):
+1. Alias in .zshrc (you will need to set the alias for current session or restart your terminal):
 ```bash
-alias config='/usr/bin/git --git-dir=$HOME/.cfg/ --work-tree=$HOME'
+alias config='/usr/bin/git --git-dir=$HOME/.cfg --work-tree=$HOME'
 ```
 2. Prevent recursion problems
 ```bash 
@@ -49,6 +49,10 @@ $ config checkout
 ```bash
 $ config config --local status.showUntrackedFiles no
 ```
+5. Switch alias in .zshrc to dotbare (you will need to set the alias for current session or restart your terminal):
+```bash
+$ alias config='dotbare'
+```
 
 ## Workflow
 You can use `config` commands to add and update your dotfiles.
@@ -60,3 +64,5 @@ $ config add .bashrc
 $ config commit -m "Add bashrc"
 $ config push
 ```
+
+`dotbare` provides a series of scripts starts with a prefix f (e.g. `dotbare fadd`, `dotbare flog` etc) that will enable a interactive experience by processing all the `git` information and display it through `fzf`. In addition, `dotbare` also comes with command line completion that you could choose to either to complete `git` commands or `dotbare` commands. 
