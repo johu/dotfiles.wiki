@@ -1,10 +1,13 @@
 # About
+
 This is my personal repository to manage and distribute my dotfiles with just git. Feel free to fork and adjust it to your needs.
 
 ## Packages
+
 The listed packages below are used. Please install them with the package manager of your choice beforehand.
 
 ### Terminal
+
 * git
 * alacritty
 * neovim
@@ -25,42 +28,60 @@ The listed packages below are used. Please install them with the package manager
 * nerd fonts
 
 ### Desktop
+
+* Optional: login manager {sddm,gdm,lightdm} (or setup a xinitrc)
+
+#### X11
+
 * bspwm
 * xrandr
 * feh
 * polybar
 * compton
 * rofi
-* Optional: login manager {sddm,gdm,lightdm} (or setup a xinitrc)
+
+#### Wayland
+
+* hyprland
+* TODO
 
 ## Setup 
+
 Fork this repository to customize it to your needs. The setup dotfile management is set up like described in [this guide](https://developer.atlassian.com/blog/2016/02/best-way-to-store-dotfiles-git-bare-repo/). Additionally to the the article the [dotbare](https://github.com/kazhala/dotbare) zsh plugin is installed to enhance the management of the bare repository. Here is a condensed version for you:
 
 1. Alias in .zshrc (you will need to set the alias for current session or restart your terminal):
+
 ```bash
 alias config='/usr/bin/git --git-dir=$HOME/.cfg --work-tree=$HOME'
 ```
 2. Prevent recursion problems
+
 ```bash 
 $ mkdir -p ~/.config/git
 $ echo "~/.cfg" >> .config/git/ignore
 ```
 3. Clone your dotfiles repository. If you have conflicting files while `config checkout`, then backup/move them away.
+
 ```bash
 $ git clone --bare <git-repo-url> $HOME/.cfg
 $ config checkout
 ```
+
 4. Don't show untracked files
+
 ```bash
 $ config config --local status.showUntrackedFiles no
 ```
 5. Switch alias in .zshrc to dotbare (you will need to set the alias for current session or restart your terminal):
+
 ```bash
 $ alias config='dotbare'
 ```
 
 ## Workflow
+
 You can use `config` commands to add and update your dotfiles.
+
 ```bash
 $ config status
 $ config add .vimrc
