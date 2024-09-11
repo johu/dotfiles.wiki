@@ -21,14 +21,24 @@ The listed packages below are used. Please install them with the package manager
 * zoxide
 * ripgrep
 * grc
+* btop
 * hack
 * noto sans
 * font awesome
 * powerline fonts
-* nerd fonts
+* nerd fonts (meslo)
 
 ### Desktop
 
+* pavucontrol
+* playerctl
+* NetworkManager
+* inotify tools
+* qt5ct
+* qt6ct
+* catppuccin-cursors
+* catppuccin-gtk
+* papirus icon theme
 * Optional: login manager {sddm,gdm,lightdm} (or setup a xinitrc)
 
 #### X11
@@ -43,7 +53,17 @@ The listed packages below are used. Please install them with the package manager
 #### Wayland
 
 * hyprland
-* TODO
+* hyprlock
+* hyprpaper
+* hyprshade
+* hyprshot
+* rofi wayland
+* slurp
+* swaync
+* waybar
+* wlogout
+* xwaylandvideobridge
+* xdg-desktop-portal-hyprland
 
 ## Setup 
 
