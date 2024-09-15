@@ -58,6 +58,7 @@ The listed packages below are used. Please install them with the package manager
 * hyprshade
 * hyprshot
 * rofi wayland
+* cliphist
 * slurp
 * swaync
 * waybar
