@@ -36,7 +36,7 @@ The listed packages below are used. Please install them with the package manager
 * inotify tools
 * qt5ct
 * qt6ct
-* catppuccin-cursors
+* bibata (cursor theme)
 * catppuccin-gtk
 * papirus icon theme
 * Optional: login manager {sddm,gdm,lightdm} (or setup a xinitrc)
