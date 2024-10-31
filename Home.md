@@ -57,6 +57,7 @@ The listed packages below are used. Please install them with the package manager
 * hyprpaper
 * hyprshade
 * hyprshot
+* hypridle
 * rofi wayland
 * cliphist
 * slurp
