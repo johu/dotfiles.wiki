@@ -9,7 +9,7 @@ The listed packages below are used. Please install them with the package manager
 ### Terminal
 
 * git
-* alacritty
+* ghostty
 * neovim
 * zsh
 * tmux
