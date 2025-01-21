@@ -30,27 +30,7 @@ The listed packages below are used. Please install them with the package manager
 
 ### Desktop
 
-* pavucontrol
-* playerctl
-* NetworkManager
-* inotify tools
-* qt5ct
-* qt6ct
-* bibata (cursor theme)
-* catppuccin-gtk
-* papirus icon theme
-* Optional: login manager {sddm,gdm,lightdm} (or setup a xinitrc)
-
-#### X11
-
-* bspwm
-* xrandr
-* feh
-* polybar
-* compton
-* rofi
-
-#### Wayland
+#### Hyprland
 
 * hyprland
 * hyprlock
@@ -66,6 +46,19 @@ The listed packages below are used. Please install them with the package manager
 * wlogout
 * xwaylandvideobridge
 * xdg-desktop-portal-hyprland
+
+#### Misc
+
+* pavucontrol
+* playerctl
+* NetworkManager
+* inotify tools
+* qt5ct
+* qt6ct
+* bibata (cursor theme)
+* catppuccin-gtk
+* papirus icon theme
+* Optional: login manager {sddm,gdm,lightdm} (or setup a xinitrc)
 
 ## Setup 
 
