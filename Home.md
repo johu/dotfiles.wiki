@@ -26,7 +26,7 @@ The listed packages below are used. Please install them with the package manager
 * noto sans
 * font awesome
 * powerline fonts
-* nerd fonts (meslo)
+* nerd fonts (meslo, jetbrains mono)
 
 ### Desktop
 
