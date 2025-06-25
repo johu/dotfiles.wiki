@@ -8,6 +8,8 @@ The listed packages below are used. Please install them with the package manager
 
 ### Terminal
 
+* curl
+* unzip
 * git
 * ghostty
 * neovim
