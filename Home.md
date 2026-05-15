@@ -56,7 +56,6 @@ The listed packages below are used. Please install them with the package manager
 * playerctl
 * NetworkManager
 * inotify tools
-* qt5ct
 * qt6ct
 * bibata (cursor theme)
 * catppuccin-gtk
