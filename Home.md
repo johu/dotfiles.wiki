@@ -39,6 +39,7 @@ The listed packages below are used. Please install them with the package manager
 * hyprpaper
 * hyprshot
 * hyprsunset
+* hyprcursor
 * hypridle
 * rofi wayland
 * cliphist
