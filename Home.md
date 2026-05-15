@@ -37,8 +37,8 @@ The listed packages below are used. Please install them with the package manager
 * hyprland
 * hyprlock
 * hyprpaper
-* hyprshade
 * hyprshot
+* hyprsunset
 * hypridle
 * rofi wayland
 * cliphist
