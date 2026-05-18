@@ -38,6 +38,7 @@ The listed packages below are used. Please install them with the package manager
 * hyprlock
 * hyprpaper
 * hyprshot
+* hyprshutdown
 * hyprsunset
 * hyprcursor
 * hypridle
