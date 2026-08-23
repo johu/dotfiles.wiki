@@ -22,6 +22,7 @@ The listed packages below are used. Please install them with the package manager
 * thefuck
 * zoxide
 * ripgrep
+* fzf
 * grc
 * btop
 * hack
