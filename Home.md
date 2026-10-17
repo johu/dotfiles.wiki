@@ -15,6 +15,8 @@ The listed packages below are used. Please install them with the package manager
 * neovim
 * zsh
 * tmux
+* herdr
+* mise
 * colordiff
 * bat
 * fd
