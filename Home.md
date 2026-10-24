@@ -45,11 +45,10 @@ The listed packages below are used. Please install them with the package manager
 * hyprsunset
 * hyprcursor
 * hypridle
-* rofi wayland
+* quickshell
 * cliphist
 * slurp
 * swaync
-* waybar
 * wlogout
 * xwaylandvideobridge
 * xdg-desktop-portal-hyprland
