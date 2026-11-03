@@ -48,7 +48,6 @@ The listed packages below are used. Please install them with the package manager
 * quickshell
 * cliphist
 * slurp
-* swaync
 * wlogout
 * xwaylandvideobridge
 * xdg-desktop-portal-hyprland
