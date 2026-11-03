@@ -60,7 +60,6 @@ The listed packages below are used. Please install them with the package manager
 * inotify tools
 * qt6ct
 * bibata (cursor theme)
-* catppuccin-gtk
 * papirus icon theme
 * Optional: login manager {sddm,gdm,lightdm} (or setup a xinitrc)
 
