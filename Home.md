@@ -36,7 +36,6 @@ The listed packages below are used. Please install them with the package manager
 ### Desktop
 
 #### Hyprland
-
 * hyprland
 * hyprlock
 * hyprpaper
@@ -49,13 +48,15 @@ The listed packages below are used. Please install them with the package manager
 * cliphist
 * slurp
 * wlogout
+* brightnessctl
+* ddcutil
+* pavucontrol
+* playerctl
 * xwaylandvideobridge
 * xdg-desktop-portal-hyprland
 
 #### Misc
 
-* pavucontrol
-* playerctl
 * NetworkManager
 * inotify tools
 * qt6ct
