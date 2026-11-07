@@ -44,6 +44,7 @@ The listed packages below are used. Please install them with the package manager
 * hyprsunset
 * hyprcursor
 * hypridle
+* hyprqt6engine
 * quickshell
 * cliphist
 * slurp
@@ -59,7 +60,6 @@ The listed packages below are used. Please install them with the package manager
 
 * NetworkManager
 * inotify tools
-* qt6ct
 * bibata (cursor theme)
 * papirus icon theme
 * Optional: login manager {sddm,gdm,lightdm} (or setup a xinitrc)
