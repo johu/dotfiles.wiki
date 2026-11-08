@@ -46,22 +46,22 @@ The listed packages below are used. Please install them with the package manager
 * hypridle
 * hyprqt6engine
 * quickshell
+* xwaylandvideobridge
+* xdg-desktop-portal-hyprland
 * cliphist
 * slurp
+* satty|swappy|gimp (screenshot editing)
 * wlogout
 * brightnessctl
 * ddcutil
 * pavucontrol
 * playerctl
-* xwaylandvideobridge
-* xdg-desktop-portal-hyprland
-
-#### Misc
-
-* NetworkManager
-* inotify tools
 * bibata (cursor theme)
 * papirus icon theme
+
+#### Misc
+* NetworkManager
+* inotify tools
 * Optional: login manager {sddm,gdm,lightdm} (or setup a xinitrc)
 
 ## Setup 
