@@ -41,11 +41,11 @@ The listed packages below are used. Please install them with the package manager
 * hyprpaper
 * hyprshot
 * hyprshutdown
-* hyprsunset
 * hyprcursor
 * hypridle
 * hyprqt6engine
 * quickshell
+* sunsetr
 * xwaylandvideobridge
 * xdg-desktop-portal-hyprland
 * cliphist
